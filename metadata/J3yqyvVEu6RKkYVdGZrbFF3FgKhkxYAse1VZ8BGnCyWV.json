@@ -1,0 +1,16 @@
+{
+  "name": "test",
+  "symbol": "DONOTBUY",
+  "description": "test",
+  "image": "http://127.0.0.1:5183/api/img/J3yqyvVEu6RKkYVdGZrbFF3FgKhkxYAse1VZ8BGnCyWV",
+  "properties": {
+    "files": [
+      {
+        "uri": "http://127.0.0.1:5183/api/img/J3yqyvVEu6RKkYVdGZrbFF3FgKhkxYAse1VZ8BGnCyWV",
+        "type": "image/png"
+      }
+    ],
+    "category": "image"
+  },
+  "extensions": {}
+}
