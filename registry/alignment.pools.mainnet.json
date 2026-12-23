@@ -85,5 +85,22 @@
     "feeMode": "creator",
     "launcher": "9iDSjBUMsFpZidTk23tdoeo5qWZsPf7xj1ZkzczcKP6W",
     "status": "pending"
+  },
+  {
+    "pool": "9CzEMGcMh2dQR7FWPhMiPefxb8nA5zVY7Yf8KLU4dbYg",
+    "baseMint": "EfpHwwXFQfyPJkU11aWwXtPMRN7aFC5SQKLFivdBg24J",
+    "name": "Teste",
+    "symbol": "TESTE",
+    "creator": "9QmEGSvQuYZCKmAPNHcL7nThmoL3AknVtkEQ8weBE66s",
+    "createdAt": 1798061551376,
+    "metadataUri": "https://raw.githubusercontent.com/synergysize/marspad-assets/main/metadata/EfpHwwXFQfyPJkU11aWwXtPMRN7aFC5SQKLFivdBg24J.json",
+    "quote": {
+      "symbol": "SOL",
+      "mint": "So11111111111111111111111111111111111111112",
+      "decimals": 9
+    },
+    "feeMode": "creator",
+    "launcher": "9QmEGSvQuYZCKmAPNHcL7nThmoL3AknVtkEQ8weBE66s",
+    "status": "pending"
   }
 ]
