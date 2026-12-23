@@ -49,6 +49,7 @@
     },
     "feeMode": "creator",
     "launcher": "CjeALBBzoU55BM3gtkkwS5rGQ2CccTkCv9Xce91JepYA",
-    "status": "pending"
+    "status": "confirmed",
+    "confirmedAt": 1798060361996
   }
 ]
