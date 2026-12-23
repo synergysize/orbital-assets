@@ -1,0 +1,16 @@
+{
+  "name": "Teste",
+  "symbol": "TESTE",
+  "description": "teste",
+  "image": "https://alignment.technology/api/img/GiTAA1syJJEd7x7mkZsCev45S2LjRZmV2USoyMCoqeyZ",
+  "properties": {
+    "files": [
+      {
+        "uri": "https://alignment.technology/api/img/GiTAA1syJJEd7x7mkZsCev45S2LjRZmV2USoyMCoqeyZ",
+        "type": "image/png"
+      }
+    ],
+    "category": "image"
+  },
+  "extensions": {}
+}
