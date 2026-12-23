@@ -1,0 +1,16 @@
+{
+  "name": "test",
+  "symbol": "DONOTBUY",
+  "description": "",
+  "image": "https://alignment.technology/api/img/Ceeg6H4ceWnSwrufiGjEzFNTSDLyY8fo1v7gNaN1pW2p",
+  "properties": {
+    "files": [
+      {
+        "uri": "https://alignment.technology/api/img/Ceeg6H4ceWnSwrufiGjEzFNTSDLyY8fo1v7gNaN1pW2p",
+        "type": "image/png"
+      }
+    ],
+    "category": "image"
+  },
+  "extensions": {}
+}
