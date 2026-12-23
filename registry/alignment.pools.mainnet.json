@@ -1,0 +1,19 @@
+[
+  {
+    "pool": "DQuXot7Cv7ZryaLScUKK1cLKk7CYtYLZuginx4mMpQRw",
+    "baseMint": "Ceeg6H4ceWnSwrufiGjEzFNTSDLyY8fo1v7gNaN1pW2p",
+    "name": "test",
+    "symbol": "DONOTBUY",
+    "creator": "AV178Lk9AbbFvW8XQ3YiPu8qYza8ZP9KVK8ThhXUghyt",
+    "createdAt": 1798060072753,
+    "metadataUri": "https://raw.githubusercontent.com/synergysize/marspad-assets/main/metadata/Ceeg6H4ceWnSwrufiGjEzFNTSDLyY8fo1v7gNaN1pW2p.json",
+    "quote": {
+      "symbol": "SOL",
+      "mint": "So11111111111111111111111111111111111111112",
+      "decimals": 9
+    },
+    "feeMode": "creator",
+    "launcher": "AV178Lk9AbbFvW8XQ3YiPu8qYza8ZP9KVK8ThhXUghyt",
+    "status": "pending"
+  }
+]
