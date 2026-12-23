@@ -1,0 +1,16 @@
+{
+  "name": "Rattlesnake",
+  "symbol": "RATTLER",
+  "description": "",
+  "image": "https://alignment.technology/api/img/6EfBpBTkB2YwYpdvh8eJCKt2bVSjCJWwv9fFQtJktqqW",
+  "properties": {
+    "files": [
+      {
+        "uri": "https://alignment.technology/api/img/6EfBpBTkB2YwYpdvh8eJCKt2bVSjCJWwv9fFQtJktqqW",
+        "type": "image/jpeg"
+      }
+    ],
+    "category": "image"
+  },
+  "extensions": {}
+}
