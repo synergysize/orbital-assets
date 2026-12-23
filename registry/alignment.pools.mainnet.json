@@ -153,5 +153,22 @@
     "feeMode": "creator",
     "launcher": "8fA3sq1oDp6jABcXTcJdvg6592dUtLemzBDbA4LtbbTE",
     "status": "pending"
+  },
+  {
+    "pool": "26pGtcTnHsTMHNdzhLG6tfXQ78g3ncVxUUonboG55XX8",
+    "baseMint": "ndyjTBX266Z7jwLey8UELp5Foc2ec6SgvQxXq72ZAP1",
+    "name": "Rattlesnake",
+    "symbol": "SSSSSSSS",
+    "creator": "8fA3sq1oDp6jABcXTcJdvg6592dUtLemzBDbA4LtbbTE",
+    "createdAt": 1798061731118,
+    "metadataUri": "https://raw.githubusercontent.com/synergysize/marspad-assets/main/metadata/ndyjTBX266Z7jwLey8UELp5Foc2ec6SgvQxXq72ZAP1.json",
+    "quote": {
+      "symbol": "SOL",
+      "mint": "So11111111111111111111111111111111111111112",
+      "decimals": 9
+    },
+    "feeMode": "creator",
+    "launcher": "8fA3sq1oDp6jABcXTcJdvg6592dUtLemzBDbA4LtbbTE",
+    "status": "pending"
   }
 ]
