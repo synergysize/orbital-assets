@@ -18,23 +18,6 @@
     "confirmedAt": 1798060076750
   },
   {
-    "pool": "37QUGqhPbuErAkEZ1vPGFnS6SeUEk9yeZ7EJAZ1gGfWC",
-    "baseMint": "5VDkMPsXvbvVkkRSFuPG4ZgCbXhazUjCwz1Se6ozE1e9",
-    "name": "AlignmentCat",
-    "symbol": "ACAT",
-    "creator": "CjeALBBzoU55BM3gtkkwS5rGQ2CccTkCv9Xce91JepYA",
-    "createdAt": 1798060323218,
-    "metadataUri": "https://raw.githubusercontent.com/synergysize/marspad-assets/main/metadata/5VDkMPsXvbvVkkRSFuPG4ZgCbXhazUjCwz1Se6ozE1e9.json",
-    "quote": {
-      "symbol": "SOL",
-      "mint": "So11111111111111111111111111111111111111112",
-      "decimals": 9
-    },
-    "feeMode": "creator",
-    "launcher": "CjeALBBzoU55BM3gtkkwS5rGQ2CccTkCv9Xce91JepYA",
-    "status": "pending"
-  },
-  {
     "pool": "HLUHA6i38TdmmZx2gTKtoMhoBDDTsCzQcrNwntFUUdTB",
     "baseMint": "7QT1EnNJ2aYqNvzGVGdgWpJAMMrRyYn5tninKRC9EExH",
     "name": "AlignmentCat",
@@ -53,20 +36,20 @@
     "confirmedAt": 1798060361996
   },
   {
-    "pool": "2YG5NpXpdFT1DLZDmiGcPFpdrbRYFBNgLHNMncZETbPh",
-    "baseMint": "6EfBpBTkB2YwYpdvh8eJCKt2bVSjCJWwv9fFQtJktqqW",
-    "name": "Rattlesnake",
-    "symbol": "RATTLER",
-    "creator": "HugJ6b113UCjY4YfALyKvdSFNijaL3eCeTtxVoqL6bYn",
-    "createdAt": 1798060362839,
-    "metadataUri": "https://raw.githubusercontent.com/synergysize/marspad-assets/main/metadata/6EfBpBTkB2YwYpdvh8eJCKt2bVSjCJWwv9fFQtJktqqW.json",
+    "pool": "DvKbSKUpx8oY8h7FCXE84a957ZHuwbGioX3cKBeah7hJ",
+    "baseMint": "GiTAA1syJJEd7x7mkZsCev45S2LjRZmV2USoyMCoqeyZ",
+    "name": "Teste",
+    "symbol": "TESTE",
+    "creator": "3GpJPZxmvbNouege869ncaQ1F7upFZm9kCc4mzLsSrQU",
+    "createdAt": 1798061349436,
+    "metadataUri": "https://raw.githubusercontent.com/synergysize/marspad-assets/main/metadata/GiTAA1syJJEd7x7mkZsCev45S2LjRZmV2USoyMCoqeyZ.json",
     "quote": {
       "symbol": "SOL",
       "mint": "So11111111111111111111111111111111111111112",
       "decimals": 9
     },
     "feeMode": "creator",
-    "launcher": "HugJ6b113UCjY4YfALyKvdSFNijaL3eCeTtxVoqL6bYn",
+    "launcher": "3GpJPZxmvbNouege869ncaQ1F7upFZm9kCc4mzLsSrQU",
     "status": "pending"
   }
 ]
