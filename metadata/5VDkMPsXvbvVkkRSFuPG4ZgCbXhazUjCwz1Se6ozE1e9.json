@@ -1,0 +1,20 @@
+{
+  "name": "AlignmentCat",
+  "symbol": "ACAT",
+  "description": "",
+  "image": "https://alignment.technology/api/img/5VDkMPsXvbvVkkRSFuPG4ZgCbXhazUjCwz1Se6ozE1e9",
+  "external_url": "https://alignment.technology/",
+  "properties": {
+    "files": [
+      {
+        "uri": "https://alignment.technology/api/img/5VDkMPsXvbvVkkRSFuPG4ZgCbXhazUjCwz1Se6ozE1e9",
+        "type": "image/webp"
+      }
+    ],
+    "category": "image"
+  },
+  "extensions": {
+    "website": "https://alignment.technology/",
+    "twitter": "https://x.com/alignyourlaunch"
+  }
+}
