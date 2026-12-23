@@ -1,0 +1,20 @@
+{
+  "name": "Alignment",
+  "symbol": "ALGN",
+  "description": "The first Rattle-coded launchpad on Meteora DBC.",
+  "image": "https://alignment.technology/api/img/CKaJc7Q2G2DJsPKAgz8hSvupo2MFPEUUifbDUb9sArq6",
+  "external_url": "https://alignment.technology/",
+  "properties": {
+    "files": [
+      {
+        "uri": "https://alignment.technology/api/img/CKaJc7Q2G2DJsPKAgz8hSvupo2MFPEUUifbDUb9sArq6",
+        "type": "image/png"
+      }
+    ],
+    "category": "image"
+  },
+  "extensions": {
+    "website": "https://alignment.technology/",
+    "twitter": "https://x.com/alignyourlaunch"
+  }
+}
