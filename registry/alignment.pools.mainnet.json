@@ -16,5 +16,22 @@
     "launcher": "AV178Lk9AbbFvW8XQ3YiPu8qYza8ZP9KVK8ThhXUghyt",
     "status": "confirmed",
     "confirmedAt": 1798060076750
+  },
+  {
+    "pool": "37QUGqhPbuErAkEZ1vPGFnS6SeUEk9yeZ7EJAZ1gGfWC",
+    "baseMint": "5VDkMPsXvbvVkkRSFuPG4ZgCbXhazUjCwz1Se6ozE1e9",
+    "name": "AlignmentCat",
+    "symbol": "ACAT",
+    "creator": "CjeALBBzoU55BM3gtkkwS5rGQ2CccTkCv9Xce91JepYA",
+    "createdAt": 1798060323218,
+    "metadataUri": "https://raw.githubusercontent.com/synergysize/marspad-assets/main/metadata/5VDkMPsXvbvVkkRSFuPG4ZgCbXhazUjCwz1Se6ozE1e9.json",
+    "quote": {
+      "symbol": "SOL",
+      "mint": "So11111111111111111111111111111111111111112",
+      "decimals": 9
+    },
+    "feeMode": "creator",
+    "launcher": "CjeALBBzoU55BM3gtkkwS5rGQ2CccTkCv9Xce91JepYA",
+    "status": "pending"
   }
 ]
