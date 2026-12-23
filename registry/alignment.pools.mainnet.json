@@ -188,5 +188,22 @@
     "launcher": "AV178Lk9AbbFvW8XQ3YiPu8qYza8ZP9KVK8ThhXUghyt",
     "status": "confirmed",
     "confirmedAt": 1798061877677
+  },
+  {
+    "pool": "Aim9PST1RqECT7D18kbe2oVEAsTLuRkaNnW8p6PDFH7G",
+    "baseMint": "CKaJc7Q2G2DJsPKAgz8hSvupo2MFPEUUifbDUb9sArq6",
+    "name": "Alignment",
+    "symbol": "ALGN",
+    "creator": "EB5DJh1rfzboQsurRofJRkVuJTEXQUtSfjjHxdNZALGN",
+    "createdAt": 1798062033090,
+    "metadataUri": "https://raw.githubusercontent.com/synergysize/marspad-assets/main/metadata/CKaJc7Q2G2DJsPKAgz8hSvupo2MFPEUUifbDUb9sArq6.json",
+    "quote": {
+      "symbol": "SOL",
+      "mint": "So11111111111111111111111111111111111111112",
+      "decimals": 9
+    },
+    "feeMode": "creator",
+    "launcher": "EB5DJh1rfzboQsurRofJRkVuJTEXQUtSfjjHxdNZALGN",
+    "status": "pending"
   }
 ]
