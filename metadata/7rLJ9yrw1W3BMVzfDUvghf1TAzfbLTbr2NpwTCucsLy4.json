@@ -1,0 +1,16 @@
+{
+  "name": "Rattlesnake",
+  "symbol": "SSSSSSSS",
+  "description": "",
+  "image": "https://alignment.technology/api/img/7rLJ9yrw1W3BMVzfDUvghf1TAzfbLTbr2NpwTCucsLy4",
+  "properties": {
+    "files": [
+      {
+        "uri": "https://alignment.technology/api/img/7rLJ9yrw1W3BMVzfDUvghf1TAzfbLTbr2NpwTCucsLy4",
+        "type": "image/jpeg"
+      }
+    ],
+    "category": "image"
+  },
+  "extensions": {}
+}
